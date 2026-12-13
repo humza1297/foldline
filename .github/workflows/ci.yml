@@ -1,0 +1,67 @@
+# CI: lint, tests and the stdlib-only core import. Packages are installed from PyPI at the
+# exact versions pinned in requirements/ (the offline machine installs the same pins from its
+# pip mirror, docs/offline.md).
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  pins:
+    name: pinned requirements install (Linux, CPython 3.12)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reference data checksums
+        run: (cd third_party && sha256sum --quiet -c SHA256SUMS)
+      - name: Install dev and extras at the pinned versions
+        run: |
+          python -m venv /tmp/venv
+          /tmp/venv/bin/python -m pip install --only-binary=:all: \
+            -r requirements/dev.txt -r requirements/extras.txt
+          /tmp/venv/bin/python -c "import django, flask, PIL, pytest; print('ok')"
+
+  test:
+    name: ruff and pytest (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install dev tools at the pinned versions
+        run: python -m pip install -r requirements/dev.txt
+      - name: ruff
+        run: python -m ruff check .
+      - name: pytest
+        run: python -m pytest -q
+
+  core-import:
+    name: core imports with the standard library only
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bare venv, no third-party packages
+        run: |
+          python -m venv --without-pip /tmp/bare
+          /tmp/bare/bin/python -I -c "import sys; sys.path.insert(0, 'src'); \
+          import foldline, foldline.cli, foldline.html.tree, foldline.css.cascade, \
+          foldline.fonts.metrics, foldline.layout.block, foldline.fold.planner, \
+          foldline.cache.store; print('core imports OK')"

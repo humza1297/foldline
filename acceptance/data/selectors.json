@@ -1,0 +1,267 @@
+[
+ {
+  "selector": "p",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[0]",
+   "html/body[1]/main[1]/article[0]/p[1]",
+   "html/body[1]/main[1]/article[0]/p[2]",
+   "html/body[1]/footer[2]/p[0]"
+  ]
+ },
+ {
+  "selector": ".link",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[0]",
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "a.link.active",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "#top",
+  "ids": [
+   "html/body[1]/header[0]"
+  ]
+ },
+ {
+  "selector": "header > nav > a",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[0]",
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "article p",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[0]",
+   "html/body[1]/main[1]/article[0]/p[1]",
+   "html/body[1]/main[1]/article[0]/p[2]"
+  ]
+ },
+ {
+  "selector": "[lang]",
+  "ids": [
+   "html",
+   "html/body[1]/main[1]/article[0]/p[2]"
+  ]
+ },
+ {
+  "selector": "[lang|=fr]",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[2]"
+  ]
+ },
+ {
+  "selector": "[data-x=\"1\"]",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "[href^=\"/\"]",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[0]",
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "[class~=bar]",
+  "ids": [
+   "html/body[1]/header[0]"
+  ]
+ },
+ {
+  "selector": "[class*=ea]",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[0]"
+  ]
+ },
+ {
+  "selector": "[class$=ve]",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "li:first-child",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[0]"
+  ]
+ },
+ {
+  "selector": "li:last-child",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[3]"
+  ]
+ },
+ {
+  "selector": "li:nth-child(2n+1)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[0]",
+   "html/body[1]/main[1]/article[0]/ul[3]/li[2]"
+  ]
+ },
+ {
+  "selector": "li:nth-child(even)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[1]",
+   "html/body[1]/main[1]/article[0]/ul[3]/li[3]"
+  ]
+ },
+ {
+  "selector": "li:nth-last-child(2)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[2]"
+  ]
+ },
+ {
+  "selector": "li:nth-of-type(3)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[2]"
+  ]
+ },
+ {
+  "selector": "p:first-of-type",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[0]",
+   "html/body[1]/footer[2]/p[0]"
+  ]
+ },
+ {
+  "selector": "p:last-of-type",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[2]",
+   "html/body[1]/footer[2]/p[0]"
+  ]
+ },
+ {
+  "selector": "section > div:empty",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/div[2]"
+  ]
+ },
+ {
+  "selector": "div:not(:empty)",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/div[3]"
+  ]
+ },
+ {
+  "selector": "input:disabled",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/input[0]"
+  ]
+ },
+ {
+  "selector": "input:checked",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/input[1]"
+  ]
+ },
+ {
+  "selector": ":root",
+  "ids": [
+   "html"
+  ]
+ },
+ {
+  "selector": "h1 + nav",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]"
+  ]
+ },
+ {
+  "selector": "h1 ~ *",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]"
+  ]
+ },
+ {
+  "selector": "p ~ ul",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]"
+  ]
+ },
+ {
+  "selector": "em, span",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[1]/em[0]",
+   "html/body[1]/main[1]/section[1]/div[3]/span[0]"
+  ]
+ },
+ {
+  "selector": "body > *",
+  "ids": [
+   "html/body[1]/header[0]",
+   "html/body[1]/main[1]",
+   "html/body[1]/footer[2]"
+  ]
+ },
+ {
+  "selector": "ul li.odd",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[1]"
+  ]
+ },
+ {
+  "selector": "p:only-child",
+  "ids": [
+   "html/body[1]/footer[2]/p[0]"
+  ]
+ },
+ {
+  "selector": "span:only-of-type",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/div[3]/span[0]"
+  ]
+ },
+ {
+  "selector": "a[href=\"/b\"]",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[1]"
+  ]
+ },
+ {
+  "selector": "section input[type=checkbox]",
+  "ids": [
+   "html/body[1]/main[1]/section[1]/input[1]"
+  ]
+ },
+ {
+  "selector": "nav a:not(.active)",
+  "ids": [
+   "html/body[1]/header[0]/nav[1]/a[0]"
+  ]
+ },
+ {
+  "selector": "HEADER",
+  "ids": [
+   "html/body[1]/header[0]"
+  ]
+ },
+ {
+  "selector": ".LINK",
+  "ids": []
+ },
+ {
+  "selector": "main :is(em, span)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/p[1]/em[0]",
+   "html/body[1]/main[1]/section[1]/div[3]/span[0]"
+  ]
+ },
+ {
+  "selector": "li:nth-child(2 of .odd)",
+  "ids": []
+ },
+ {
+  "selector": "li:nth-child(1 of .odd)",
+  "ids": [
+   "html/body[1]/main[1]/article[0]/ul[3]/li[1]"
+  ]
+ }
+]

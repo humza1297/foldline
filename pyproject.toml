@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foldline"
+version = "0.0.1.dev0"
+description = "A server-side layout-analysis engine for Django and Flask that computes the fold per viewport, sends above-the-fold content first, and defers the rest behind exact-height placeholders without causing layout shift."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+# The core has no runtime dependencies. Keep this list empty (checked by the acceptance runner).
+dependencies = []
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Framework :: Django",
+    "Framework :: Flask",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.optional-dependencies]
+django = ["django>=4.2"]
+flask = ["flask>=2.3"]
+images = ["Pillow>=10"]
+# Only for tools/capture_fixtures.py, run online before the sprints. Not pinned in requirements/.
+capture = ["playwright>=1.40"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+foldline = "foldline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+foldline = ["static/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra -p no:cacheprovider"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "."]
+extend-exclude = ["third_party", "wheelhouse", ".venv", "fixtures", "testpages", "references"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+# zip() without strict= is fine here; lengths are checked where they matter.
+ignore = ["B905"]

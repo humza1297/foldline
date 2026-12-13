@@ -1,0 +1,202 @@
+[
+ {
+  "selector": "*",
+  "specificity": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "selector": "p",
+  "specificity": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "selector": ".a",
+  "specificity": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "selector": "#x",
+  "specificity": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "selector": "a.link.active",
+  "specificity": [
+   0,
+   2,
+   1
+  ]
+ },
+ {
+  "selector": "#top > nav a",
+  "specificity": [
+   1,
+   0,
+   2
+  ]
+ },
+ {
+  "selector": "[href]",
+  "specificity": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "selector": "li:nth-child(2n+1)",
+  "specificity": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "selector": "p::first-line",
+  "specificity": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "selector": "p:first-line",
+  "specificity": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "selector": ":not(#a)",
+  "specificity": [
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "selector": ":not(.a, p)",
+  "specificity": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "selector": ":is(#a, .b) p",
+  "specificity": [
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "selector": ":where(#a) p",
+  "specificity": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "selector": "ul li + li",
+  "specificity": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "selector": "div > p ~ span.x[title]",
+  "specificity": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "selector": "#a#b",
+  "specificity": [
+   2,
+   0,
+   0
+  ]
+ },
+ {
+  "selector": ":root",
+  "specificity": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "selector": "a:hover::before",
+  "specificity": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "selector": "html body div#main.content p:first-child",
+  "specificity": [
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "selector": "[type=\"text\"]:disabled",
+  "specificity": [
+   0,
+   2,
+   0
+  ]
+ },
+ {
+  "selector": ":nth-child(2 of .x)",
+  "specificity": [
+   0,
+   2,
+   0
+  ]
+ },
+ {
+  "selector": "*.a",
+  "specificity": [
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "selector": "ul > li:not(:first-child)",
+  "specificity": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "selector": ":is(p, div) > span",
+  "specificity": [
+   0,
+   0,
+   2
+  ]
+ }
+]

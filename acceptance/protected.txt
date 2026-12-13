@@ -1,0 +1,30 @@
+# Protected files. Claude Code never edits these. The human changes one only on purpose, in a
+# separate commit, then creates a new annotated tag acceptance-vN and records it in
+# docs/decisions.md (see docs/workflow.md). Check C2 compares the working tree with the newest
+# acceptance-vN tag, reading this list from that tag.
+#
+# Syntax, one rule per line, first match wins:
+#   <glob>                  the file must not change, be added or be deleted
+#   <glob> freeze:N         files may be ADDED up to sprint N (never changed); after sprint N the
+#                           tag must already contain them (the human re-tags after sprint N)
+#   <glob> above:<line>     only the part above <line> is protected
+# '**' matches across folders, '*' within one folder.
+acceptance/**
+tests/test_acceptance.py
+scripts/accept.sh
+scripts/try_*.sh
+scripts/start_sprint.sh
+scripts/finish_sprint.sh
+docs/interfaces.md
+docs/sprints.md
+docs/sprints/**
+docs/workflow.md
+docs/success-criteria.md above:## Results
+CLAUDE.md
+.github/workflows/ci.yml
+requirements/**
+third_party/**
+fixtures/** freeze:0
+testpages/** freeze:0
+fonts/** freeze:0
+references/golden/** freeze:2

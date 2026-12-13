@@ -1,0 +1,12 @@
+# Development tools, pinned exactly. Installed from the machine's pip mirror by
+# scripts/setup_offline.sh (or: pip install -r requirements/dev.txt).
+# Resolved for Linux x86_64, CPython 3.12 (see docs/offline.md).
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+colorama==0.4.6 ; sys_platform == "win32"
+ruff==0.17.7
+# Build backend, needed offline for the sprint 19 wheel build.
+setuptools==84.2.1

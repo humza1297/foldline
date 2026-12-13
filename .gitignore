@@ -1,0 +1,38 @@
+# Patterns are root-anchored (leading /) so packed files in third_party/, fixtures/,
+# testpages/, fonts/ and references/ are never ignored by accident.
+
+# Python packages are NOT packed in this repository: they install from the pip mirror at the
+# versions pinned in requirements/. A local wheelhouse/ folder is allowed but never committed.
+/wheelhouse/
+
+# Upload archives built from this folder
+/*.zip
+
+# Python bytecode (no packed file is named like this)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+/.venv/
+/venv/
+
+# Tool caches
+/.pytest_cache/
+/.ruff_cache/
+/.mypy_cache/
+/.coverage
+/htmlcov/
+
+# Build artifacts
+/build/
+/dist/
+/src/*.egg-info/
+/*.egg-info/
+
+# Local results of the harness, the acceptance runner and the try_* tools
+/harness/results/
+
+# Editors and OS
+/.idea/
+/.vscode/
+.DS_Store

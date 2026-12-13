@@ -1,0 +1,27 @@
+# Tests written with the scaffold. Check C9: each must still exist, and from its sprint on it must
+# pass (not be skipped). Format: <sprint> <pytest node id>
+0 tests/test_smoke.py::test_core_imports
+0 tests/test_smoke.py::test_version
+0 tests/test_smoke.py::test_buckets_constant
+0 tests/test_js_size.py::test_foldline_js_under_2kb
+0 tests/test_cli.py::test_help_lists_every_command
+0 tests/test_cli.py::test_unknown_command_is_usage_error
+0 tests/test_tools_help.py::test_every_cli_answers_help
+1 tests/test_harness.py::test_fixture_validation
+2 tests/test_harness.py::test_calculated_cls
+3 tests/test_html.py::test_tokenizer_basic
+4 tests/test_html.py::test_tree_builder_basic
+5 tests/test_css.py::test_parser_and_specificity
+6 tests/test_css.py::test_cascade_and_media
+7 tests/test_fonts.py::test_font_reader
+8 tests/test_linebreak.py::test_line_breaking
+9 tests/test_layout.py::test_block_layout
+10 tests/test_layout.py::test_inline_layout
+11 tests/test_layout.py::test_flex_layout
+12 tests/test_layout.py::test_unsupported_detector
+13 tests/test_fold.py::test_fold_planner
+14 tests/test_fold.py::test_streaming
+15 tests/test_cache.py::test_invalidation
+16 tests/test_adapters.py::test_django_middleware
+17 tests/test_adapters.py::test_flask_extension
+17 tests/test_adapters.py::test_image_variants

@@ -1,0 +1,17 @@
+# Normalise text to LF so checksums and scripts behave the same everywhere.
+* text=auto eol=lf
+*.sh text eol=lf
+
+# Packed and reference data: never touch line endings or content.
+/third_party/** -text
+/fixtures/** -text
+/testpages/** -text
+/fonts/** -text
+/references/** -text
+*.whl binary
+*.ttf binary
+*.otf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.webp binary

@@ -1,0 +1,282 @@
+[
+ {
+  "query": "all",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "screen",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "print",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(min-width: 768px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(max-width: 767px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(min-width: 768px) and (max-width: 1023px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": true,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "screen and (min-width: 1024px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(orientation: portrait)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(orientation: landscape)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(max-height: 900px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": false,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(min-aspect-ratio: 16/10)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(hover: hover)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(pointer: coarse)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(pointer: fine)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(prefers-color-scheme: dark)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(prefers-color-scheme: light)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(min-resolution: 2dppx)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(resolution: 1dppx)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "not print",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "not screen and (min-width: 768px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "print, (max-width: 400px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(width >= 768px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(400px < width < 1000px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": true,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(min-width: 48em)",
+  "expected": {
+   "360x800": false,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "only screen and (max-width: 1440px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(color)",
+  "expected": {
+   "360x800": true,
+   "768x1024": true,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(grid)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(monochrome)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(prefers-reduced-motion: reduce)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(min-width)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "garbage((",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(max-width: 360px)",
+  "expected": {
+   "360x800": true,
+   "768x1024": false,
+   "1440x900": false
+  }
+ },
+ {
+  "query": "(min-width: 1440px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": true
+  }
+ },
+ {
+  "query": "(min-width: 1441px)",
+  "expected": {
+   "360x800": false,
+   "768x1024": false,
+   "1440x900": false
+  }
+ }
+]
